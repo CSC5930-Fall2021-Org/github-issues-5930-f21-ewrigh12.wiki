@@ -1,0 +1,3 @@
+While working on HW5, I discovered that I set a build running timer while in class, which ran builds over break. While few builds were successful after leaving class, it wasn't long until the builds failed. Every build had the failure "ERROR: Error fetching remote repo 'origin'." This is most likely because it ran out of space. However, I did get the build to run on a time loop for 15 minutes at a time and that worked. The screenshot is attached below. This is for option 1 for HW5. I thought that using the console option to find where my builds passed and failed was cool and helpful.
+
+ [Screenshots](https://docs.google.com/document/d/15su9SOKd81UXV7cR2YvWuxUnwkKLdz12GTY8rhYiiiI/edit)
